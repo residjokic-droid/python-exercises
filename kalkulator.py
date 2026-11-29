@@ -15,21 +15,19 @@ def unesi_broj(uneti):
             return broj
         except ValueError:
             print("Moras uneti broj, ne smes tekst!")
+def racunanje(broj_jedan, operacija, broj_dva):
+        if operacija == "mnozenje":
+            return broj_jedan*broj_dva
+        elif operacija == "deljenje":
+            return broj_jedan/broj_dva
+        elif operacija == "sabiranje":
+            return broj_jedan+broj_dva
+        elif operacija == "oduzimanje":
+            return broj_jedan-broj_dva
 while True:
     racunske_operacije = unesi_racunsku_operaciju("Odaberi racunsku operaciju(ugasi za gasenje kalkulatora): ")
     broj_jedan = unesi_broj("Koliko iznosi prvi broj: ")
     broj_dva = unesi_broj("Koliko iznosi drugi broj: ")
-    if racunske_operacije == "mnozenje":
-        print(broj_jedan*broj_dva)
-    elif racunske_operacije == "deljenje":
-        if broj_dva == 0:
-            print("Broj dva ne sme biti 0")
-        else:
-            print(broj_jedan/broj_dva)
-    elif racunske_operacije == "sabiranje":
-        print(broj_jedan+broj_dva)
-    elif racunske_operacije == "oduzimanje":
-        print(broj_jedan-broj_dva)
-        
-
+    racunica = racunanje(broj_jedan, racunske_operacije, broj_dva)
+    print(float(racunica))
     
