@@ -19,7 +19,10 @@ def racunanje(broj_jedan, operacija, broj_dva):
         if operacija == "mnozenje":
             return broj_jedan*broj_dva
         elif operacija == "deljenje":
-            return broj_jedan/broj_dva
+            if broj_dva == 0:
+                return None
+            else:
+                return broj_jedan/broj_dva
         elif operacija == "sabiranje":
             return broj_jedan+broj_dva
         elif operacija == "oduzimanje":
@@ -29,5 +32,8 @@ while True:
     broj_jedan = unesi_broj("Koliko iznosi prvi broj: ")
     broj_dva = unesi_broj("Koliko iznosi drugi broj: ")
     racunica = racunanje(broj_jedan, racunske_operacije, broj_dva)
-    print(float(racunica))
+    if racunica is None:
+        print("Broj dva ne sme biti 0")
+    else:
+        print(float(racunica))
     
