@@ -11,3 +11,4 @@ if pitanje == "da":
     print("Idemo ponovo")
 else:
     print("Doviđenja")
+
